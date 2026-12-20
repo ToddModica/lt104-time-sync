@@ -1,0 +1,13 @@
+# Build output
+publish/
+src/**/bin/
+src/**/obj/
+
+# Local logs and editor files
+*.log
+.vscode/
+.idea/
+
+# Windows artifacts
+Thumbs.db
+Desktop.ini
