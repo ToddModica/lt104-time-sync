@@ -152,4 +152,4 @@ Lt104TimeSync.exe sync      执行一次校时并退出
 
 ## 许可证
 
-本项目使用 MIT License，详见 [LICENSE](LICENSE)。
+本项目采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。
